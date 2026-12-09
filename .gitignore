@@ -1,0 +1,6 @@
+*.zip
+val_predictions.csv
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
